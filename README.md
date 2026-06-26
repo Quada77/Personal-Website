@@ -1,2 +1,16 @@
-# Personal-Website
-这是我vibe coding出来的一个个人网站，旨在介绍自己的经验，可供参考。
+# Personal Website
+
+亓宾的个人作品集网站，使用 React + Vite 构建。网站用于展示视觉设计、AI 设计、品牌设计与 vibe coding 相关能力。
+
+## 本地运行
+
+```bash
+npm install
+npm run dev
+```
+
+## 构建
+
+```bash
+npm run build
+```
